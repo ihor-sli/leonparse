@@ -1,0 +1,12 @@
+leon:
+  max-concurrent-calls: 3
+  feign:
+    client:
+      base-url: https://leonbets.com/api-2
+      sports-path: /betline/sports?ctag=en-US&flags=urlv2
+      events-path: /betline/events/all?ctag=en-US&hideClosed=true&flags=reg,urlv2,mm2,rrc,nodup
+      event-path: /betline/event/all?ctag=en-US&flags=reg,urlv2,mm2,rrc,nodup,smgv2,outv2,wd3
+    retryer:
+      period-ms: 100
+      max-period-ms: 500
+      max-attempts: 3
